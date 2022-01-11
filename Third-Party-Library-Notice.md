@@ -1,3 +1,5 @@
+TsubameViewerは以下のソフトウェア・ライブラリに依存しています。
+
 ### I18N-Portable
 
 I18N-Portable
