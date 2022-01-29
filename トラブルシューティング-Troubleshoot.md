@@ -14,7 +14,8 @@
 
 1. ツバメビューアを終了する
 2. C:\Users\{UserName}\AppData\Local\Packages\18803tor4kichi.TsubameViewer_4pjhgkyx0a7ee\TempState を開く
-3. tsubame_temp.db と tsubame_temp-log.db を削除する
+3. **tsubame_temp-log.db** を削除してアプリの動作を確認してみる
+4. 直らない場合は **tsubame_temp.db** も削除する
 4. 以上
 
 ### アプリを修復する
